@@ -1,5 +1,8 @@
 {
-  "id": "fd_smoke_int2",
+  "id": [
+    "fd_smoke_int2",
+    "fd_smoke"
+  ],
   "fg": [
     {
       "weight": 10,
